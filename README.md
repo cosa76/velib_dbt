@@ -1,8 +1,15 @@
-I chose a topic that concerns many people: public transportation, using the case study of Velib', the bike sharing service in Paris. 
+Welcome to your new dbt project!
 
-The goal of this data engineering project is to make service quality indicators of the service available to the public.
+### Using the starter project
 
-The API used is public:https://data.opendatasoft.com/api/explore/v2.1/catalog/datasets/velib-disponibilite-en-temps-reel@parisdata/records
+Try running the following commands:
+- dbt run
+- dbt test
 
-The results of this work is accessible on this public dashboard: https://app.hex.tech/cathelain/app/3afe5660-7096-41af-9752-d0d9753c5efe/latest
 
+### Resources:
+- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
+- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
+- Join the [dbt community](https://getdbt.com/community) to learn from other analytics engineers
+- Find [dbt events](https://events.getdbt.com) near you
+- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
